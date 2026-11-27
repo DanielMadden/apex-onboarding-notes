@@ -1,5 +1,9 @@
 # 2019 REFERRAL CULTURE SPEECH
 
+- Course section: `Section 1 — Referrals`
+- Part: `01 — Referral Culture`
+- Video name: `2019 REFERRAL CULTURE SPEECH`
+
 - Source: https://vimeo.com/1204978901
 - Provider: Vimeo
 - Duration: 13:48

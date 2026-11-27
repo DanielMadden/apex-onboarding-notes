@@ -1,5 +1,9 @@
 # Chairman's Month // Hype Promo
 
+- Course section: `Welcome`
+- Part: `02 — Platinum rule`
+- Video name: `Chairman's Month // Hype Promo`
+
 - Source: https://vimeo.com/990787478
 - Provider: Vimeo
 - Duration: 2:38

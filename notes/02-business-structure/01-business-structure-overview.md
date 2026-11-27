@@ -1,5 +1,9 @@
 # Globe Life Organization and Team Structure Overview
 
+- Course section: `Section 2 — Business Structure`
+- Part: `01 — Business Structure overview`
+- Video name: `Globe Life Organization and Team Structure Overview`
+
 - Source: https://www.loom.com/share/6405c1c52dfb4ef69875141ceb7ec862
 - Provider: Loom
 - Duration: 3:32

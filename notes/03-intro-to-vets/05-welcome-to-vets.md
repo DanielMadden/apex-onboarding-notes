@@ -1,5 +1,9 @@
 # This is the Veteran Market!
 
+- Course section: `Section 3 — Intro to Vets`
+- Part: `05 — Welcome to Vets`
+- Video name: `This is the Veteran Market!`
+
 - Source: https://vimeo.com/1110230218
 - Provider: Vimeo
 - Duration: 2:20

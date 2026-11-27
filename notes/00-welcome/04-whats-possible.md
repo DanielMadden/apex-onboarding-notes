@@ -1,5 +1,9 @@
 # Firat Ucar #1 Producer 2025
 
+- Course section: `Welcome`
+- Part: `04 — Whats possible`
+- Video name: `Firat Ucar #1 Producer 2025`
+
 - Source: https://vimeo.com/1187714189
 - Provider: Vimeo
 - Duration: 2:41

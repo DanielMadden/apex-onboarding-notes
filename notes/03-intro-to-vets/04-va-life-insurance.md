@@ -1,5 +1,9 @@
 # VA Life Insurance
 
+- Course section: `Section 3 — Intro to Vets`
+- Part: `04 — VA life insurance`
+- Video name: `VA Life Insurance`
+
 - Source: https://www.youtube.com/watch?v=MuZCTjyWuXc
 - Provider: Youtube
 - Duration: 15:24

@@ -1,5 +1,9 @@
 # Our Policy Holders | Don's Story - Long Version
 
+- Course section: `Welcome`
+- Part: `05 — Why we do this`
+- Video name: `Our Policy Holders | Don's Story - Long Version`
+
 - Source: https://vimeo.com/868627989
 - Provider: Vimeo
 - Duration: 5:33

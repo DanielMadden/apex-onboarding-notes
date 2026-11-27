@@ -1,5 +1,9 @@
 # Why Plus Leads Matter
 
+- Course section: `Section 1 — Referrals`
+- Part: `02 — Why Referrals are important`
+- Video name: `Why Plus Leads Matter`
+
 - Source: https://www.youtube.com/watch?v=CnI0HJXtGGY
 - Provider: Youtube
 - Duration: 5:43

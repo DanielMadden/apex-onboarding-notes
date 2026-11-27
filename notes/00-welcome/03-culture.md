@@ -1,5 +1,9 @@
 # Joe Nelson // AO Culture Reel
 
+- Course section: `Welcome`
+- Part: `03 — Culture`
+- Video name: `Joe Nelson // AO Culture Reel`
+
 - Source: https://vimeo.com/1177805373
 - Provider: Vimeo
 - Duration: 0:47

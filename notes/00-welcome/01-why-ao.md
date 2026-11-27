@@ -1,5 +1,8 @@
 # Why AO?
 
+- Course section: `Welcome`
+- Part: `01 — WHY AO`
+- Video name: `Why AO?`
 - Source: https://vimeo.com/948455016
 - Provider: Vimeo
 - Duration: 1:17

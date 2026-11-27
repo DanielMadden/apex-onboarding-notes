@@ -1,5 +1,9 @@
 # Apex Pathway To Partnership
 
+- Course section: `Section 2 — Business Structure`
+- Part: `04 — Pathway to Partnership`
+- Video name: `Apex Pathway To Partnership`
+
 - Source: https://www.youtube.com/watch?v=oGxCUN_7z40
 - Provider: Youtube
 - Duration: 6:09

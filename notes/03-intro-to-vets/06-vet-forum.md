@@ -1,5 +1,9 @@
 # Monday Sales Forum 08 03 2026
 
+- Course section: `Section 3 — Intro to Vets`
+- Part: `06 — Vet Forum`
+- Video name: `Monday Sales Forum 08 03 2026`
+
 - Source: https://www.youtube.com/watch?v=pw9zvAdj_5k
 - Provider: Youtube
 - Duration: 45:17

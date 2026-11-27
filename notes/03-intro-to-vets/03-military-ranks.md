@@ -1,5 +1,9 @@
 # Military Ranks
 
+- Course section: `Section 3 — Intro to Vets`
+- Part: `03 — Military ranks`
+- Video name: `Military Ranks`
+
 - Source: https://www.youtube.com/watch?v=PHYxaAWaOOw
 - Provider: Youtube
 - Duration: 3:21

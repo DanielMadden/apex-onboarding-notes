@@ -1,5 +1,9 @@
 # 8 Commandments of Insurance
 
+- Course section: `Section 2 — Business Structure`
+- Part: `02 — 8 Commandments`
+- Video name: `8 Commandments of Insurance`
+
 - Source: https://www.youtube.com/watch?v=cih7Z63hF5w
 - Provider: Youtube
 - Duration: 5:07

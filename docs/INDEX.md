@@ -39,34 +39,34 @@ tasks, questions, and timestamp bookmarks. Personal review remains separate.
 
 ### Welcome
 
-- [Why AO?](../notes/why-ao-welcome-why-ao.md)
-- [Chairman's Month / Hype Promo](../notes/chairman-s-month-hype-promo-welcome-platinum-rule.md)
-- [AO Culture Reel](../notes/joe-nelson-ao-culture-reel-welcome-culture.md)
-- [Firat Ucar: #1 Producer 2025](../notes/firat-ucar-1-producer-2025-welcome-whats-possible.md)
-- [Don's Story](../notes/our-policy-holders-don-s-story-long-version-welcome-why-we-do-this.md)
+- [01 — Why AO?](../notes/00-welcome/01-why-ao.md)
+- [02 — Platinum Rule](../notes/00-welcome/02-platinum-rule.md)
+- [03 — Culture](../notes/00-welcome/03-culture.md)
+- [04 — What's Possible](../notes/00-welcome/04-whats-possible.md)
+- [05 — Why We Do This](../notes/00-welcome/05-why-we-do-this.md)
 
 ### Section 1: Referrals
 
-- [2019 Referral Culture Speech](../notes/2019-referral-culture-speech-section-1-referral-culture.md)
-- [Why Plus Leads Matter](../notes/why-plus-leads-matter-section-1-why-referrals.md)
-- [Free Benefits for Clients](../notes/free-benefits-for-clients-section-1-free-benefits.md)
+- [01 — Referral Culture](../notes/01-referrals/01-referral-culture.md)
+- [02 — Why Referrals Are Important](../notes/01-referrals/02-why-referrals-are-important.md)
+- [03 — Referrals and Free Benefits](../notes/01-referrals/03-referrals-free-benefits.md)
 
 ### Section 2: Business Structure
 
-- [Organization and Team Structure](../notes/globe-life-organization-and-team-structure-overview-section-2-business-structure-overview.md)
-- [8 Commandments of Insurance](../notes/8-commandments-of-insurance-section-2-eight-commandments.md)
-- [Enzo Iftiu: Leader of the Year](../notes/enzo-iftiu-leader-of-the-year-section-2-who-is-enzo.md)
-- [Apex Pathway to Partnership](../notes/apex-pathway-to-partnership-section-2-pathway-to-partnership.md)
-- [Legend of the Blue Rolex](../notes/this-is-the-legend-of-the-blue-rolex-section-2-rolex.md)
+- [01 — Business Structure Overview](../notes/02-business-structure/01-business-structure-overview.md)
+- [02 — 8 Commandments](../notes/02-business-structure/02-eight-commandments.md)
+- [03 — Who Is Enzo?](../notes/02-business-structure/03-who-is-enzo.md)
+- [04 — Pathway to Partnership](../notes/02-business-structure/04-pathway-to-partnership.md)
+- [05 — Rolex](../notes/02-business-structure/05-rolex.md)
 
 ### Section 3: Intro to Vets
 
-- [Have You Gotten These Emails Yet?](../notes/this-is-the-veteran-market-section-3-emails.md)
-- [What Happens When Someone Dies](../notes/what-happens-when-someone-dies-section-3-when-someone-dies.md)
-- [Military Ranks](../notes/military-ranks-section-3-military-ranks.md)
-- [VA Life Insurance](../notes/va-life-insurance-section-3-va-life-insurance.md)
-- [Welcome to Vets](../notes/this-is-the-veteran-market-section-3-welcome-to-vets.md)
-- [Monday Sales Forum](../notes/monday-sales-forum-08-03-2026-section-3-vet-forum.md)
+- [01 — Have You Gotten These Emails Yet?](../notes/03-intro-to-vets/01-have-you-gotten-these-emails-yet.md)
+- [02 — What Happens When Someone Dies](../notes/03-intro-to-vets/02-what-happens-when-someone-dies.md)
+- [03 — Military Ranks](../notes/03-intro-to-vets/03-military-ranks.md)
+- [04 — VA Life Insurance](../notes/03-intro-to-vets/04-va-life-insurance.md)
+- [05 — Welcome to Vets](../notes/03-intro-to-vets/05-welcome-to-vets.md)
+- [06 — Vet Forum](../notes/03-intro-to-vets/06-vet-forum.md)
 
 ## Open tasks
 

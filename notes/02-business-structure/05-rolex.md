@@ -1,5 +1,9 @@
 # This is the Legend of the Blue Rolex //
 
+- Course section: `Section 2 — Business Structure`
+- Part: `05 — Rolex`
+- Video name: `This is the Legend of the Blue Rolex //`
+
 - Source: https://vimeo.com/1127994961
 - Provider: Vimeo
 - Duration: 2:17

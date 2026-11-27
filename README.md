@@ -56,6 +56,14 @@ bypass DRM or a paywall.
 
 Queue states are documented in [docs/QUEUE.md](docs/QUEUE.md).
 
+## Note naming
+
+Notes use `notes/<section-number>-<section-name>/<part-number>-<part-name>.md`.
+Zero-padded numbers keep the folders and lesson files in course order on GitHub
+and in local file browsers. Each note records the course section, course part,
+and provider video name separately because the lesson label and video title can
+differ.
+
 ## Validate
 
 The validator uses only the Python standard library:
@@ -90,7 +98,10 @@ data/queue.json          Machine-readable discovery and processing queue
 data/course-inventory.json Public-safe observed lesson catalog
 docs/INDEX.md            Human dashboard
 docs/QUEUE.md            Queue semantics
-notes/                   Public-safe original notes, when created
+notes/00-welcome/        Welcome notes ordered by part
+notes/01-referrals/      Section 1 notes ordered by part
+notes/02-business-structure/ Section 2 notes ordered by part
+notes/03-intro-to-vets/  Section 3 notes ordered by part
 templates/video-note.md  Per-video notes and bookmark template
 templates/task-list.md   Cross-video task template
 scripts/                 Validation utilities

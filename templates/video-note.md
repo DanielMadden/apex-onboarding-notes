@@ -1,8 +1,9 @@
 # {{ video title }}
 
-- Source: {{ canonical video URL }}
 - Course section: {{ observed section or unknown }}
-- Course part: {{ observed part or unknown }}
+- Part: {{ zero-padded part number and observed lesson name }}
+- Video name: {{ provider video title }}
+- Source: {{ canonical video URL }}
 - Duration: {{ duration or unknown }}
 - Processed: {{ date }}
 - Personally reviewed: No

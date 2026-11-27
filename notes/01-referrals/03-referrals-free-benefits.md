@@ -1,5 +1,9 @@
 # Free Benefits for clients
 
+- Course section: `Section 1 — Referrals`
+- Part: `03 — Referrals are easy because we have free benefits`
+- Video name: `Free Benefits for clients`
+
 - Source: https://www.youtube.com/watch?v=PIdb_9xy3rU
 - Provider: Youtube
 - Duration: 2:36

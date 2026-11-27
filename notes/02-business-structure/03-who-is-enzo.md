@@ -1,5 +1,9 @@
 # Enzo Iftiu Leader of The Year!
 
+- Course section: `Section 2 — Business Structure`
+- Part: `03 — Who is Enzo (Founder of Apex)`
+- Video name: `Enzo Iftiu Leader of The Year!`
+
 - Source: https://vimeo.com/1167896187
 - Provider: Vimeo
 - Duration: 3:57

@@ -1,5 +1,9 @@
 # What Happens when someone dies
 
+- Course section: `Section 3 — Intro to Vets`
+- Part: `02 — What happens when someone dies`
+- Video name: `What Happens when someone dies`
+
 - Source: https://www.youtube.com/watch?v=qUUJhYQQYew
 - Provider: Youtube
 - Duration: 7:52
