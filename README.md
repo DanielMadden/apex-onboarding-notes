@@ -7,9 +7,10 @@ watched, understood, or completed in the source system.
 
 ## Repository status
 
-- Source-page discovery: pending
+- Source-page discovery: Apex Bootcamp inventoried; other source pages pending
 - Direct video discovery: 19 accessible lesson entries collected locally
-- Transcript processing: 1 of 19 accessible lesson entries processed
+- Transcript processing: 19 of 19 accessible lesson entries processed
+- Analysis: 19 of 19 notes drafted with bookmarks and follow-up tasks
 - Personal review: pending
 
 See [docs/INDEX.md](docs/INDEX.md) for the human-readable dashboard and

@@ -8,33 +8,30 @@
 
 ## Summary
 
-This short promotional introduction presents AO through agent testimonials. The
-speakers emphasize feeling more control and purpose in their work, incentive
-travel and convention experiences, and a close-knit culture built around
-friendship and shared enthusiasm. It explains the emotional appeal of joining
-AO rather than providing operational training or specific onboarding steps.
+This short promotional montage presents AO through agent testimonials about
+greater control, purpose, incentive travel, conventions, and community. Its
+main function is motivational: it illustrates the experience AO wants new
+agents to associate with the organization, but it does not explain how travel,
+recognition, compensation, or advancement are earned.
 
 ## Key concepts
 
 - Agents describe autonomy and a renewed sense of purpose as major benefits.
-- Travel incentives and conventions are used as evidence of opportunity.
-- Community, friendship, and belonging are central parts of the pitch.
-- The video is motivational; it does not explain qualification requirements,
-  compensation, or how the benefits are earned.
+- International trips and conventions are presented as visible rewards.
+- Friendship, belonging, and shared enthusiasm are central to the pitch.
+- The examples are testimonials, not evidence about typical agent outcomes.
 
 ## Tasks
 
-- [ ] Decide which claimed benefits personally matter enough to investigate.
-- [ ] Find the written qualification rules for conventions and incentive trips.
-- [ ] Keep motivational claims separate from verified compensation and benefit
-  details in later notes.
+- [ ] Decide which claimed benefits matter enough to investigate further.
+- [ ] Find the written qualification rules and expenses for conventions and trips.
+- [ ] Keep motivational claims separate from verified compensation and benefit details.
 
 ## Questions
 
-- What production or performance thresholds qualify someone for these trips?
-- Which expenses are paid by AO, and which remain the agent's responsibility?
-- How typical are these experiences across new agents rather than selected
-  testimonials?
+- What production thresholds qualify an agent for conventions or trips?
+- Which travel expenses are paid by AO, and which remain with the agent?
+- How common are these outcomes among first-year agents?
 
 ## Bookmarks
 
