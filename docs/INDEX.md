@@ -33,6 +33,10 @@ source; that duplicate is preserved for later human verification rather than
 silently guessing which mapping is wrong. Direct access-controlled URLs live in
 the ignored `.video-notes/queue.json`, not in the public repository.
 
+| Lesson | Processing | Personal review | Notes |
+| --- | --- | --- | --- |
+| Why AO? | Processed from provider captions | Not reviewed | [Summary and bookmarks](../notes/why-ao-welcome-why-ao.md) |
+
 ## Open tasks
 
 - [x] Inventory every currently visible Apex Bootcamp section and part.

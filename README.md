@@ -9,7 +9,7 @@ watched, understood, or completed in the source system.
 
 - Source-page discovery: pending
 - Direct video discovery: 19 accessible lesson entries collected locally
-- Transcript processing: pending
+- Transcript processing: 1 of 19 accessible lesson entries processed
 - Personal review: pending
 
 See [docs/INDEX.md](docs/INDEX.md) for the human-readable dashboard and
