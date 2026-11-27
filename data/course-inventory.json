@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "observed_at": "2026-11-27",
+  "source": "https://apexlegacy.ai/bootcamp",
+  "direct_urls": "Stored only in the ignored local .video-notes queue",
+  "sections": [
+    {
+      "section": "Welcome",
+      "title": "Welcome",
+      "access": "available",
+      "lessons": [
+        {"title": "WHY AO", "provider": "vimeo", "url_status": "collected"},
+        {"title": "Platinum rule", "provider": "vimeo", "url_status": "collected"},
+        {"title": "Culture", "provider": "vimeo", "url_status": "collected"},
+        {"title": "Whats possible", "provider": "vimeo", "url_status": "collected"},
+        {"title": "Why we do this", "provider": "vimeo", "url_status": "collected"}
+      ]
+    },
+    {
+      "section": "Section 1",
+      "title": "Referrals",
+      "access": "available",
+      "lessons": [
+        {"title": "Referral Culture", "provider": "vimeo", "url_status": "collected"},
+        {"title": "Why Referrals are important", "provider": "youtube", "url_status": "collected"},
+        {"title": "Referrals are easy because we have free benefits", "provider": "youtube", "url_status": "collected"}
+      ]
+    },
+    {
+      "section": "Section 2",
+      "title": "Business Structure",
+      "access": "available",
+      "lessons": [
+        {"title": "Business Structure overview", "provider": "loom", "url_status": "collected"},
+        {"title": "8 Commandments", "provider": "youtube", "url_status": "collected"},
+        {"title": "Who is Enzo (Founder of Apex)", "provider": "vimeo", "url_status": "collected"},
+        {"title": "Pathway to Partnership", "provider": "youtube", "url_status": "collected"},
+        {"title": "Rolex", "provider": "vimeo", "url_status": "collected"}
+      ]
+    },
+    {
+      "section": "Section 3",
+      "title": "Intro to Vets",
+      "access": "available",
+      "lessons": [
+        {"title": "Have you gotten these emails yet?", "provider": "vimeo", "url_status": "collected"},
+        {"title": "What happens when someone dies", "provider": "youtube", "url_status": "collected"},
+        {"title": "Military ranks", "provider": "youtube", "url_status": "collected"},
+        {"title": "VA life insurance", "provider": "youtube", "url_status": "collected"},
+        {"title": "Welcome to Vets", "provider": "vimeo", "url_status": "collected"},
+        {"title": "Vet Forum", "provider": "youtube", "url_status": "collected"}
+      ]
+    },
+    {
+      "section": "Section 4",
+      "title": "Your Market & Script",
+      "access": "locked",
+      "lessons": [
+        {"title": "Jake Veteran Training", "provider": null, "url_status": "blocked"},
+        {"title": "The PSTA Framework", "provider": null, "url_status": "blocked"},
+        {"title": "The Value Equation", "provider": null, "url_status": "blocked"},
+        {"title": "Your Role on the Call", "provider": null, "url_status": "blocked"},
+        {"title": "The Straight Line Sale", "provider": null, "url_status": "blocked"},
+        {"title": "HP Pro 101", "provider": null, "url_status": "blocked"},
+        {"title": "How to Get Referrals", "provider": null, "url_status": "blocked"},
+        {"title": "The Three-Way Text", "provider": null, "url_status": "blocked"},
+        {"title": "The 5 Major Concerns Every Client Has", "provider": null, "url_status": "blocked"},
+        {"title": "How to Build Plans in HP Pro", "provider": null, "url_status": "blocked"},
+        {"title": "Objection Handling", "provider": null, "url_status": "blocked"},
+        {"title": "Handling Objections with A-PSTA", "provider": null, "url_status": "blocked"},
+        {"title": "Handling I Already Have Insurance", "provider": null, "url_status": "blocked"},
+        {"title": "Assuming the Sale", "provider": null, "url_status": "blocked"},
+        {"title": "The Cooldown Process", "provider": null, "url_status": "blocked"}
+      ]
+    },
+    {
+      "section": "Section 5",
+      "title": "Products, Quoting & EAPP",
+      "access": "locked",
+      "lessons": [
+        {"title": "Download Eapp", "provider": null, "url_status": "blocked"},
+        {"title": "Eapp Walkthrough", "provider": null, "url_status": "blocked"},
+        {"title": "Quoting", "provider": null, "url_status": "blocked"},
+        {"title": "Slight Break: How to go to Conference", "provider": null, "url_status": "blocked"}
+      ]
+    },
+    {
+      "section": "Section 6",
+      "title": "Post-Sale",
+      "access": "locked",
+      "lessons": [
+        {"title": "Post Sale", "provider": null, "url_status": "blocked"},
+        {"title": "Post Sale Brief", "provider": null, "url_status": "blocked"},
+        {"title": "How to hit your goals", "provider": null, "url_status": "blocked"}
+      ]
+    },
+    {
+      "section": "Section 7",
+      "title": "Role-play & Objections",
+      "access": "locked",
+      "lessons": [
+        {"title": "Sales Greetings and Objections", "provider": null, "url_status": "blocked"}
+      ]
+    },
+    {
+      "section": "Section 8",
+      "title": "Group Training",
+      "access": "locked",
+      "lessons": []
+    },
+    {
+      "section": "Section 9",
+      "title": "How to Get Leads.. Get Coded",
+      "access": "locked",
+      "lessons": [
+        {"title": "How to Get Leads.. Get Coded", "provider": null, "url_status": "blocked"}
+      ]
+    }
+  ]
+}

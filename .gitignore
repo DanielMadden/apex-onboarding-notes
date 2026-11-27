@@ -1,0 +1,43 @@
+# Private/local inputs and authentication material
+.env
+.env.*
+!.env.example
+*.cookie
+*.cookies
+cookies.txt
+browser-profile/
+browser-state/
+private/
+secrets/
+.video-notes/
+
+# Downloaded or derived media
+media/
+downloads/
+audio/
+video/
+transcripts/
+raw/
+cache/
+*.mp3
+*.m4a
+*.wav
+*.flac
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.srt
+*.vtt
+
+# Generated processing output is reviewed before promotion into notes/
+generated/
+work/
+
+# Python and editor artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.idea/
+.vscode/

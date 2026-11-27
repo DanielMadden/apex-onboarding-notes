@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "updated_at": null,
+  "items": [
+    {
+      "id": "apex-bootcamp-root",
+      "kind": "source_page",
+      "title": "Apex Legacy Bootcamp",
+      "source_url": "https://apexlegacy.ai/bootcamp",
+      "provider": "web",
+      "section": null,
+      "part": null,
+      "discovery_status": "pending",
+      "processing_status": "not_ready",
+      "personal_review_status": "not_reviewed",
+      "source_completion_status": "unknown",
+      "notes_path": null,
+      "discovered_from": null
+    },
+    {
+      "id": "planet-altig-ao-videos",
+      "kind": "source_page",
+      "title": "AO Videos",
+      "source_url": "https://www.planetaltig.com/ao-videos",
+      "provider": "web",
+      "section": null,
+      "part": null,
+      "discovery_status": "pending",
+      "processing_status": "not_ready",
+      "personal_review_status": "not_reviewed",
+      "source_completion_status": "unknown",
+      "notes_path": null,
+      "discovered_from": null
+    },
+    {
+      "id": "ao-globe-life-vimeo-showcase",
+      "kind": "source_page",
+      "title": "AO Globe Life Vimeo Showcase",
+      "source_url": "https://vimeo.com/showcase/8172764?video=1223835744",
+      "provider": "vimeo",
+      "section": null,
+      "part": null,
+      "discovery_status": "pending",
+      "processing_status": "not_ready",
+      "personal_review_status": "not_reviewed",
+      "source_completion_status": "unknown",
+      "notes_path": null,
+      "discovered_from": null
+    },
+    {
+      "id": "path-to-partnership",
+      "kind": "source_page",
+      "title": "Path to Partnership",
+      "source_url": "https://aoglobelife.com/path-to-partnership/",
+      "provider": "web",
+      "section": null,
+      "part": null,
+      "discovery_status": "pending",
+      "processing_status": "not_ready",
+      "personal_review_status": "not_reviewed",
+      "source_completion_status": "unknown",
+      "notes_path": null,
+      "discovered_from": null
+    }
+  ]
+}
