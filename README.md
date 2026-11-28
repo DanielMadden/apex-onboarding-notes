@@ -7,10 +7,12 @@ watched, understood, or completed in the source system.
 
 ## Repository status
 
-- Source-page discovery: Apex Bootcamp inventoried; other source pages pending
-- Direct video discovery: 19 accessible lesson entries collected locally
-- Transcript processing: 19 of 19 accessible lesson entries processed
-- Analysis: 19 of 19 notes drafted with bookmarks and follow-up tasks
+- Source-page discovery: Welcome and Sections 1–7 inventoried; Sections 8–9 and
+  other source pages pending
+- Direct video discovery: 42 accessible lesson entries collected locally
+- Transcript processing: 42 of 42 accessible lesson entries processed
+- Analysis: 42 of 42 notes drafted with bookmarks and follow-up tasks
+- Offline video library: 36 unique Section 1–7 sources downloaded locally
 - Personal review: pending
 
 See [docs/INDEX.md](docs/INDEX.md) for the human-readable dashboard and
@@ -84,12 +86,16 @@ PYTHONPATH=../video-downloader-note-taker/src \
 
 PYTHONPATH=../video-downloader-note-taker/src \
   python3 -m video_notes.cli --workspace . process
+
+PYTHONPATH=../video-downloader-note-taker/src \
+  python3 -m video_notes.cli --workspace . download --id QUEUE_ITEM_ID
 ```
 
 The second command retrieves metadata and available captions. Add
 `--model /absolute/path/to/ggml-large-v3-turbo.bin` to enable local Whisper
 fallback when a source has no captions. Generated working transcripts remain
-inside the ignored `.video-notes/` directory.
+inside the ignored `.video-notes/` directory. Offline MP4s are stored in the
+ignored `.video-notes/videos/` directory and are never committed.
 
 ## Layout
 
@@ -102,6 +108,10 @@ notes/00-welcome/        Welcome notes ordered by part
 notes/01-referrals/      Section 1 notes ordered by part
 notes/02-business-structure/ Section 2 notes ordered by part
 notes/03-intro-to-vets/  Section 3 notes ordered by part
+notes/04-your-market-and-script/ Section 4 notes ordered by part
+notes/05-products-quoting-and-eapp/ Section 5 notes ordered by part
+notes/06-post-sale/      Section 6 notes ordered by part
+notes/07-role-play-and-objections/ Section 7 notes ordered by part
 templates/video-note.md  Per-video notes and bookmark template
 templates/task-list.md   Cross-video task template
 scripts/                 Validation utilities

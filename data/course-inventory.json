@@ -54,58 +54,58 @@
     {
       "section": "Section 4",
       "title": "Your Market & Script",
-      "access": "locked",
+      "access": "available",
       "lessons": [
-        {"title": "Jake Veteran Training", "provider": null, "url_status": "blocked"},
-        {"title": "The PSTA Framework", "provider": null, "url_status": "blocked"},
-        {"title": "The Value Equation", "provider": null, "url_status": "blocked"},
-        {"title": "Your Role on the Call", "provider": null, "url_status": "blocked"},
-        {"title": "The Straight Line Sale", "provider": null, "url_status": "blocked"},
-        {"title": "HP Pro 101", "provider": null, "url_status": "blocked"},
-        {"title": "How to Get Referrals", "provider": null, "url_status": "blocked"},
-        {"title": "The Three-Way Text", "provider": null, "url_status": "blocked"},
-        {"title": "The 5 Major Concerns Every Client Has", "provider": null, "url_status": "blocked"},
-        {"title": "How to Build Plans in HP Pro", "provider": null, "url_status": "blocked"},
-        {"title": "Objection Handling", "provider": null, "url_status": "blocked"},
-        {"title": "Handling Objections with A-PSTA", "provider": null, "url_status": "blocked"},
-        {"title": "Handling I Already Have Insurance", "provider": null, "url_status": "blocked"},
-        {"title": "Assuming the Sale", "provider": null, "url_status": "blocked"},
-        {"title": "The Cooldown Process", "provider": null, "url_status": "blocked"}
+        {"title": "Jake Veteran Training", "provider": "youtube", "url_status": "collected"},
+        {"title": "The PSTA Framework", "provider": "youtube", "url_status": "collected"},
+        {"title": "The Value Equation", "provider": "youtube", "url_status": "collected"},
+        {"title": "Your Role on the Call", "provider": "youtube", "url_status": "collected"},
+        {"title": "The Straight Line Sale", "provider": "youtube", "url_status": "collected"},
+        {"title": "HP Pro 101", "provider": "youtube", "url_status": "collected"},
+        {"title": "How to Get Referrals", "provider": "youtube", "url_status": "collected"},
+        {"title": "The Three-Way Text", "provider": "youtube", "url_status": "collected"},
+        {"title": "The 5 Major Concerns Every Client Has", "provider": "youtube", "url_status": "collected"},
+        {"title": "How to Build Plans in HP Pro", "provider": "youtube", "url_status": "collected"},
+        {"title": "Objection Handling", "provider": "youtube", "url_status": "collected"},
+        {"title": "Handling Objections with A-PSTA", "provider": "youtube", "url_status": "collected"},
+        {"title": "Handling I Already Have Insurance", "provider": "youtube", "url_status": "collected"},
+        {"title": "Assuming the Sale", "provider": "youtube", "url_status": "collected"},
+        {"title": "The Cooldown Process", "provider": "youtube", "url_status": "collected"}
       ]
     },
     {
       "section": "Section 5",
       "title": "Products, Quoting & EAPP",
-      "access": "locked",
+      "access": "available",
       "lessons": [
-        {"title": "Download Eapp", "provider": null, "url_status": "blocked"},
-        {"title": "Eapp Walkthrough", "provider": null, "url_status": "blocked"},
-        {"title": "Quoting", "provider": null, "url_status": "blocked"},
-        {"title": "Slight Break: How to go to Conference", "provider": null, "url_status": "blocked"}
+        {"title": "Download Eapp", "provider": "vimeo", "url_status": "collected"},
+        {"title": "Eapp Walkthrough", "provider": "youtube", "url_status": "collected"},
+        {"title": "Quoting", "provider": "vimeo", "url_status": "collected"},
+        {"title": "Slight Break: How to go to Conference", "provider": "vimeo", "url_status": "collected"}
       ]
     },
     {
       "section": "Section 6",
       "title": "Post-Sale",
-      "access": "locked",
+      "access": "available",
       "lessons": [
-        {"title": "Post Sale", "provider": null, "url_status": "blocked"},
-        {"title": "Post Sale Brief", "provider": null, "url_status": "blocked"},
-        {"title": "How to hit your goals", "provider": null, "url_status": "blocked"}
+        {"title": "Post Sale", "provider": "vimeo", "url_status": "collected"},
+        {"title": "Post Sale Brief", "provider": "vimeo", "url_status": "collected"},
+        {"title": "How to hit your goals", "provider": "youtube", "url_status": "collected"}
       ]
     },
     {
       "section": "Section 7",
       "title": "Role-play & Objections",
-      "access": "locked",
+      "access": "available",
       "lessons": [
-        {"title": "Sales Greetings and Objections", "provider": null, "url_status": "blocked"}
+        {"title": "Sales Greetings and Objections", "provider": "youtube", "url_status": "collected"}
       ]
     },
     {
       "section": "Section 8",
       "title": "Group Training",
-      "access": "locked",
+      "access": "available_not_inventoried",
       "lessons": []
     },
     {
