@@ -7,12 +7,12 @@ watched, understood, or completed in the source system.
 
 ## Repository status
 
-- Source-page discovery: Welcome and Sections 1–7 inventoried; Sections 8–9 and
+- Source-page discovery: Welcome and Sections 1–8 inventoried; Section 9 and
   other source pages pending
-- Direct video discovery: 42 accessible lesson entries collected locally
-- Transcript processing: 42 of 42 accessible lesson entries processed
-- Analysis: 42 of 42 notes drafted with bookmarks and follow-up tasks
-- Offline video library: 36 unique Section 1–7 sources downloaded locally
+- Direct video discovery: 47 accessible video entries collected locally
+- Transcript processing: 42 of 47 entries processed
+- Analysis: 42 of 42 processed entries have notes and bookmarks
+- Offline video library: 41 unique Section 1–8 sources downloaded locally
 - Personal review: pending
 
 See [docs/INDEX.md](docs/INDEX.md) for the human-readable dashboard and

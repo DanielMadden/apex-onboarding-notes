@@ -105,8 +105,17 @@
     {
       "section": "Section 8",
       "title": "Group Training",
-      "access": "available_not_inventoried",
-      "lessons": []
+      "access": "available",
+      "lessons": [
+        {"title": "Day 1 homework", "provider": "youtube", "url_status": "existing_reference"},
+        {"title": "Day 2 Onboarding", "provider": "youtube", "url_status": "collected"},
+        {"title": "Day 2 Homework", "provider": "youtube", "url_status": "collected"},
+        {"title": "Day 3 Onboarding", "provider": "youtube", "url_status": "collected"},
+        {"title": "Day 3 Homework", "provider": "youtube", "url_status": "existing_reference"},
+        {"title": "Day 4 Onboarding", "provider": "youtube", "url_status": "collected"},
+        {"title": "Day 4 Homework", "provider": null, "url_status": "no_video"},
+        {"title": "Day 5 Onboarding", "provider": "youtube", "url_status": "collected"}
+      ]
     },
     {
       "section": "Section 9",

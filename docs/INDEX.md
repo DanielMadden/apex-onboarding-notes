@@ -13,32 +13,37 @@ Processing must never be treated as personal review or source completion.
 
 | Source | Discovery | Processing | Personal review | Source completion |
 | --- | --- | --- | --- | --- |
-| [Apex Legacy Bootcamp](https://apexlegacy.ai/bootcamp) | Welcome and Sections 1–7 collected | 42 of 42 processed | Not reviewed | Not inferred |
+| [Apex Legacy Bootcamp](https://apexlegacy.ai/bootcamp) | Welcome and Sections 1–8 collected | 42 of 47 processed | Not reviewed | Not inferred |
 | [AO Videos](https://www.planetaltig.com/ao-videos) | Pending | Not ready | Not reviewed | Unknown |
 | [AO Globe Life Vimeo Showcase](https://vimeo.com/showcase/8172764?video=1223835744) | Pending | Not ready | Not reviewed | Unknown |
 | [Path to Partnership](https://aoglobelife.com/path-to-partnership/) | Pending | Not ready | Not reviewed | Unknown |
 
 ## Sections and parts
 
-The live course inventory was observed on 2026-11-27. Welcome and Sections 1–7
-were accessible and inventoried. Sections 8–9 were not collected in this pass;
-no attempt was made to bypass access controls. See
+The live course inventory was observed on 2026-11-27. Welcome and Sections 1–8
+were accessible and inventoried. Section 9 was not collected in this pass; no
+attempt was made to bypass access controls. See
 [`data/course-inventory.json`](../data/course-inventory.json) for the ordered
 lesson catalog.
 
 ## Videos
 
-Forty-two accessible lesson entries were queued locally: 15 Vimeo, 26 YouTube,
+Forty-seven accessible video entries were queued locally: 15 Vimeo, 31 YouTube,
 and 1 Loom. Two Section 3 lesson labels currently resolve to the same Vimeo
 source; that duplicate is preserved for later human verification rather than
 silently guessing which mapping is wrong. Direct access-controlled URLs live in
 the ignored `.video-notes/queue.json`, not in the public repository.
 
-All 42 accessible lesson entries have local transcripts: 17 from provider
+Forty-two entries have local transcripts: 17 from provider
 captions and 25 from local Whisper. Every entry has a drafted public-safe
 summary, tasks, questions, and timestamp bookmarks. Personal review remains
-separate. The ignored local offline library contains 36 unique Section 1–7 MP4s;
-Welcome videos were not part of the offline-download request.
+separate. The five new Section 8 sources were download-only and remain queued
+for future processing. The ignored local offline library contains 41 unique
+Section 1–8 MP4s; Welcome videos were not part of the offline-download request.
+
+Section 8 contains five new downloads: Day 2–5 onboarding and the Miguel mock
+call. Its Day 1 and Day 3 homework point back to Jake Veteran Training and VA
+Life Insurance, which were already downloaded, and Day 4 homework has no video.
 
 ### Welcome
 
@@ -108,10 +113,10 @@ Welcome videos were not part of the offline-download request.
 
 ## Open tasks
 
-- [x] Inventory Welcome and Sections 1–7 in the Apex Bootcamp.
-- [x] Record Sections 8–9 as not yet inventoried without bypassing access.
+- [x] Inventory Welcome and Sections 1–8 in the Apex Bootcamp.
+- [x] Record Section 9 as not yet inventoried without bypassing access.
 - [x] Collect the direct provider URL for each currently accessible video.
-- [ ] Revisit Sections 8–9 in a separate pass.
+- [ ] Revisit Section 9 in a separate pass.
 - [x] Process queued videos with the companion tool.
 - [x] Draft summaries, questions, tasks, and timestamp bookmarks for all 42.
 - [ ] Personally review bookmarks and add personal notes.
