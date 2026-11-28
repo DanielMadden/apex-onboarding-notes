@@ -13,7 +13,7 @@ Processing must never be treated as personal review or source completion.
 
 | Source | Discovery | Processing | Personal review | Source completion |
 | --- | --- | --- | --- | --- |
-| [Apex Legacy Bootcamp](https://apexlegacy.ai/bootcamp) | Welcome and Sections 1–8 collected | 42 of 47 processed | Not reviewed | Not inferred |
+| [Apex Legacy Bootcamp](https://apexlegacy.ai/bootcamp) | Welcome and Sections 1–8 collected | 42 of 47 processed | Not reviewed | 41/41 parts opened; homework not verified |
 | [AO Videos](https://www.planetaltig.com/ao-videos) | Pending | Not ready | Not reviewed | Unknown |
 | [AO Globe Life Vimeo Showcase](https://vimeo.com/showcase/8172764?video=1223835744) | Pending | Not ready | Not reviewed | Unknown |
 | [Path to Partnership](https://aoglobelife.com/path-to-partnership/) | Pending | Not ready | Not reviewed | Unknown |
@@ -111,6 +111,11 @@ Life Insurance, which were already downloaded, and Day 4 homework has no video.
 
 - [01 — Sales Greetings and Objections](../notes/07-role-play-and-objections/01-sales-greetings-and-objections.md)
 
+### Section 8: Group Training
+
+- [Homework checklist](../notes/08-group-training/homework-checklist.md) — four
+  homework blocks gathered; completion remains unverified
+
 ## Open tasks
 
 - [x] Inventory Welcome and Sections 1–8 in the Apex Bootcamp.
@@ -119,4 +124,5 @@ Life Insurance, which were already downloaded, and Day 4 homework has no video.
 - [ ] Revisit Section 9 in a separate pass.
 - [x] Process queued videos with the companion tool.
 - [x] Draft summaries, questions, tasks, and timestamp bookmarks for all 42.
+- [x] Gather the four Section 8 homework blocks and resource links.
 - [ ] Personally review bookmarks and add personal notes.

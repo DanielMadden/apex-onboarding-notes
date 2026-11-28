@@ -112,6 +112,7 @@ notes/04-your-market-and-script/ Section 4 notes ordered by part
 notes/05-products-quoting-and-eapp/ Section 5 notes ordered by part
 notes/06-post-sale/      Section 6 notes ordered by part
 notes/07-role-play-and-objections/ Section 7 notes ordered by part
+notes/08-group-training/ Section 8 homework checklist
 templates/video-note.md  Per-video notes and bookmark template
 templates/task-list.md   Cross-video task template
 scripts/                 Validation utilities
