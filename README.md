@@ -95,7 +95,10 @@ The second command retrieves metadata and available captions. Add
 `--model /absolute/path/to/ggml-large-v3-turbo.bin` to enable local Whisper
 fallback when a source has no captions. Generated working transcripts remain
 inside the ignored `.video-notes/` directory. Offline MP4s are stored in the
-ignored `.video-notes/videos/` directory and are never committed.
+ignored `.video-notes/videos/` directory and are never committed. The local
+library uses `NN - Section Name/NN - Part Name.mp4` so Finder and iPad transfers
+preserve course order. The shared Section 3 source appears under both lesson
+names as a hard link, without storing the video twice on this computer.
 
 ## Layout
 
