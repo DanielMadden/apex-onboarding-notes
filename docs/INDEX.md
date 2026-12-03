@@ -118,6 +118,7 @@ Life Insurance, which were already downloaded, and Day 4 homework has no video.
 
 ## Live training meetings
 
+- [December 1, 2026 — Situation awareness and immediate rebuttals](../notes/meetings/2026-12-01-situation-awareness.md)
 - [December 2, 2026 — Referral training](../notes/meetings/2026-12-02-referral-training.md)
 - [December 3, 2026 — Problem awareness and HP Pro study notes](../notes/meetings/2026-12-03-problem-awareness.md)
 
