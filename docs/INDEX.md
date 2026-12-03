@@ -116,6 +116,10 @@ Life Insurance, which were already downloaded, and Day 4 homework has no video.
 - [Homework checklist](../notes/08-group-training/homework-checklist.md) — four
   homework blocks gathered; completion remains unverified
 
+## Live training meetings
+
+- [December 2, 2026 — Referral training](../notes/meetings/2026-12-02-referral-training.md)
+
 ## Open tasks
 
 - [x] Inventory Welcome and Sections 1–8 in the Apex Bootcamp.
